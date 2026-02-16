@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Marks Table</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+
+    .table-container {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+      width: 90%;
+      max-width: 900px;
+      overflow-x: auto;
+      transition: 0.3s ease;
+    }
+
+    .table-container:hover {
+      transform: translateY(-5px);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: center;
+    }
+
+    caption {
+      font-size: 1.8em;
+      font-weight: bold;
+      margin-bottom: 20px;
+      color: #764ba2;
+    }
+
+    thead {
+      background: #667eea;
+      color: white;
+    }
+
+    th, td {
+      padding: 12px;
+      border: 1px solid #ddd;
+      transition: background 0.3s ease;
+    }
+
+    th {
+      font-weight: bold;
+    }
+
+    tbody tr:nth-child(even) {
+      background-color: #f2f2f2;
+    }
+
+    tbody tr:hover {
+      background-color: #dfe6ff;
+      cursor: pointer;
+    }
+
+    tbody th {
+      background-color: #f9f9ff;
+      color: #333;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      caption {
+        font-size: 1.3em;
+      }
+
+      th, td {
+        padding: 8px;
+        font-size: 0.9em;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="table-container">
+    <table>
+      <caption>Student Marks Report - Semester 1</caption>
+
+      <thead>
+        <tr>
+          <th scope="col">Student Name</th>
+          <th scope="col">Math</th>
+          <th scope="col">Science</th>
+          <th scope="col">English</th>
+          <th scope="col">Average</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <th scope="row">Alice</th>
+          <td>85</td>
+          <td>78</td>
+          <td>92</td>
+          <td>85</td>
+        </tr>
+        <tr>
+          <th scope="row">Bob</th>
+          <td>70</td>
+          <td>88</td>
+          <td>75</td>
+          <td>78</td>
+        </tr>
+        <tr>
+          <th scope="row">Charlie</th>
+          <td>95</td>
+          <td>90</td>
+          <td>85</td>
+          <td>90</td>
+        </tr>
+        <tr>
+          <th scope="row">Diana</th>
+          <td>88</td>
+          <td>84</td>
+          <td>91</td>
+          <td>88</td>
+        </tr>
+      </tbody>
+
+    </table>
+  </div>
+
+</body>
+</html>

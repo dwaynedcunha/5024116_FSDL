@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hall Ticket - Exam Entry Pass</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#667eea,#764ba2);
+    padding:20px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+/* PRINT SETTINGS */
+@media print{
+    body{
+        background:white;
+        padding:0;
+    }
+    .ticket-container{
+        box-shadow:none;
+        border:2px solid #000;
+    }
+    .no-print{
+        display:none;
+    }
+}
+
+/* MAIN CONTAINER */
+.ticket-container{
+    width:100%;
+    max-width:850px;
+    background:white;
+    border-radius:12px;
+    border:3px solid #222;
+    padding:40px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.3);
+    transition:0.4s ease;
+}
+
+.ticket-container:hover{
+    transform:translateY(-5px);
+}
+
+/* HEADER */
+.ticket-header{
+    text-align:center;
+    margin-bottom:30px;
+    border-bottom:2px solid #333;
+    padding-bottom:15px;
+    animation:fadeDown 1s ease;
+}
+
+.ticket-header h1{
+    font-size:2.5em;
+    letter-spacing:3px;
+    color:#1a1a1a;
+}
+
+.institution-name{
+    font-weight:bold;
+    color:#2c3e50;
+    margin-bottom:5px;
+}
+
+/* CONTENT GRID */
+.ticket-content{
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:30px;
+}
+
+/* STUDENT DETAILS */
+.detail-row{
+    display:grid;
+    grid-template-columns:150px 1fr;
+    margin-bottom:15px;
+}
+
+.detail-label{
+    font-weight:bold;
+    color:#2c3e50;
+}
+
+.detail-value{
+    border-bottom:1px solid #333;
+    padding:8px;
+}
+
+/* PHOTO SECTION */
+.photo-placeholder{
+    width:160px;
+    height:190px;
+    border:2px dashed #555;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:#777;
+    margin:auto;
+    transition:0.3s;
+}
+
+.photo-placeholder:hover{
+    background:#f4f4f4;
+}
+
+/* EXAM DETAILS */
+.exam-details{
+    margin-top:30px;
+    border-top:2px solid #333;
+    padding-top:20px;
+}
+
+.exam-details h3{
+    text-align:center;
+    margin-bottom:15px;
+    text-decoration:underline;
+}
+
+.exam-info{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+.exam-field-value{
+    border:1px solid #333;
+    padding:10px;
+}
+
+/* SIGNATURE */
+.signature-section{
+    margin-top:30px;
+    border-top:2px solid #333;
+    padding-top:30px;
+}
+
+.signature-row{
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr;
+    gap:30px;
+    text-align:center;
+}
+
+.signature-box{
+    border-top:2px solid #333;
+    padding-top:60px;
+}
+
+/* INSTRUCTIONS */
+.ticket-instructions{
+    margin-top:25px;
+    border:1px dashed #777;
+    padding:15px;
+    background:#fafafa;
+    transition:0.3s;
+}
+
+.ticket-instructions:hover{
+    background:#f0f0f0;
+}
+
+/* FOOTER */
+.ticket-footer{
+    border-top:2px solid #333;
+    margin-top:20px;
+    padding-top:15px;
+    text-align:center;
+    font-size:0.85em;
+}
+
+/* PRINT BUTTON */
+.print-button{
+    text-align:center;
+    margin-top:25px;
+}
+
+.print-button button{
+    background:linear-gradient(45deg,#ff416c,#ff4b2b);
+    color:white;
+    border:none;
+    padding:14px 35px;
+    font-size:1em;
+    border-radius:30px;
+    cursor:pointer;
+    transition:0.3s;
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+.print-button button:hover{
+    transform:scale(1.1);
+}
+
+/* ANIMATION */
+@keyframes fadeDown{
+    from{
+        opacity:0;
+        transform:translateY(-20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .ticket-content{
+        grid-template-columns:1fr;
+    }
+    .exam-info{
+        grid-template-columns:1fr;
+    }
+    .signature-row{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+</head>

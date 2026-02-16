@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hall Ticket - Exam Entry Pass</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background: linear-gradient(135deg,#667eea,#764ba2);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      font-family: Arial, sans-serif;
+    }
+
+    .ticket-card {
+      max-width: 900px;
+      width: 100%;
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+      padding: 30px;
+      transition: transform 0.3s ease;
+    }
+
+    .ticket-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .photo-placeholder {
+      width: 160px;
+      height: 190px;
+      border: 2px dashed #555;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #777;
+      margin: auto;
+    }
+
+    .ticket-instructions {
+      border: 1px dashed #777;
+      background: #fafafa;
+      padding: 15px;
+      border-radius: 10px;
+      margin-top: 20px;
+    }
+
+    @media print {
+      body {
+        background: #fff;
+        padding: 0;
+      }
+      .ticket-card {
+        box-shadow: none;
+      }
+      .no-print {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="ticket-card">
+
+    <!-- HEADER -->
+    <div class="text-center mb-4">
+      <h4 class="text-secondary mb-1">FSDL Academy</h4>
+      <h2 class="fw-bold">Hall Ticket - Exam Entry Pass</h2>
+    </div>
+
+    <!-- CONTENT GRID -->
+    <div class="row mb-4">
+      <!-- STUDENT DETAILS -->
+      <div class="col-md-8">
+        <div class="row mb-2">
+          <div class="col-5 fw-bold">Name:</div>
+          <div class="col-7 border-bottom">Alice Johnson</div>
+        </div>
+        <div class="row mb-2">
+          <div class="col-5 fw-bold">Roll Number:</div>
+          <div class="col-7 border-bottom">FSDL2026-01</div>
+        </div>
+        <div class="row mb-2">
+          <div class="col-5 fw-bold">Class:</div>
+          <div class="col-7 border-bottom">Full-Stack Development - Week 05</div>
+        </div>
+        <div class="row mb-2">
+          <div class="col-5 fw-bold">DOB:</div>
+          <div class="col-7 border-bottom">15-Feb-2005</div>
+        </div>
+      </div>
+
+      <!-- PHOTO -->
+      <div class="col-md-4 d-flex align-items-center">
+        <div class="photo-placeholder">Photo<br>Here</div>
+      </div>
+    </div>
+
+    <!-- EXAM DETAILS -->
+    <div class="mb-4">
+      <h5 class="text-center text-decoration-underline mb-3">Exam Information</h5>
+      <div class="row g-3">
+        <div class="col-md-6 border p-2 rounded"><strong>Exam Date:</strong> 25-Feb-2026</div>
+        <div class="col-md-6 border p-2 rounded"><strong>Exam Time:</strong> 10:00 AM - 1:00 PM</div>
+        <div class="col-md-6 border p-2 rounded"><strong>Exam Venue:</strong> Room 203, FSDL Campus</div>
+        <div class="col-md-6 border p-2 rounded"><strong>Subject:</strong> Full-Stack Web Development</div>
+      </div>
+    </div>
+
+    <!-- SIGNATURES -->
+    <div class="mb-4">
+      <div class="row text-center">
+        <div class="col-md-4 mt-3">
+          <div class="border-top pt-5">Student Signature</div>
+        </div>
+        <div class="col-md-4 mt-3">
+          <div class="border-top pt-5">Instructor Signature</div>
+        </div>
+        <div class="col-md-4 mt-3">
+          <div class="border-top pt-5">Exam Coordinator</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- INSTRUCTIONS -->
+    <div class="ticket-instructions">
+      <strong>Instructions:</strong>
+      <ul class="mb-0">
+        <li>Carry this hall ticket to the examination hall.</li>
+        <li>Arrive at least 30 minutes before the exam start time.</li>
+        <li>Electronic devices are strictly prohibited.</li>
+        <li>Ensure your details match your ID card.</li>
+        <li>Follow all instructions given by exam invigilators.</li>
+      </ul>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="text-center mt-3 text-muted small">
+      FSDL Academy &copy; 2026. All Rights Reserved.
+    </div>
+
+    <!-- PRINT BUTTON -->
+    <div class="text-center mt-4 no-print">
+      <button class="btn btn-danger btn-lg" onclick="window.print()">Print Hall Ticket</button>
+    </div>
+
+  </div>
+
+  <!-- Bootstrap JS (optional for interactive features) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

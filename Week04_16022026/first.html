@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My First Webpage - Bootstrap + JS</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 40px 0;
+      background: linear-gradient(135deg, #89f7fe, #66a6ff);
+      display: flex;
+      justify-content: center;
+      min-height: 100vh;
+      align-items: center;
+    }
+
+    header {
+      background: linear-gradient(45deg, #141E30, #243B55);
+      color: white;
+      padding: 25px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+      animation: slideDown 1s ease-in-out;
+      margin-bottom: 20px;
+    }
+
+    main {
+      background-color: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+    }
+
+    main:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.35);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 28px;
+      letter-spacing: 1px;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.6;
+      color: #333;
+      transition: color 0.3s ease;
+    }
+
+    p:hover {
+      color: #007BFF;
+    }
+
+    @keyframes slideDown {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Bootstrap Card Customization */
+    .custom-card {
+      border-radius: 12px;
+      transition: transform 0.3s, box-shadow 0.3s, background-color 0.3s;
+    }
+
+    .custom-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.35);
+    }
+
+    /* Highlight effect when clicked */
+    .highlight {
+      background-color: #f0f8ff !important;
+      border-left: 5px solid #007BFF;
+    }
+
+    @media (max-width: 600px) {
+      h1 { font-size: 22px; }
+      p { font-size: 16px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- Header -->
+    <header>
+      <h1>Welcome to My First Webpage!</h1>
+    </header>
+
+    <!-- Main Content using Bootstrap Card -->
+    <div class="card custom-card p-4" id="mainCard">
+      <p>This is my first HTML webpage created during Week 01.</p>
+      <p>I'm learning full-stack development with FSDL.</p>
+      <button id="greetBtn" class="btn btn-primary mt-3">Click Me!</button>
+    </div>
+
+  </div>
+
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Custom JavaScript -->
+  <script>
+    const mainCard = document.getElementById('mainCard');
+    const greetBtn = document.getElementById('greetBtn');
+
+    // Highlight card on click
+    mainCard.addEventListener('click', () => {
+      mainCard.classList.add('highlight');
+      setTimeout(() => mainCard.classList.remove('highlight'), 1200);
+    });
+
+    // Button click shows greeting
+    greetBtn.addEventListener('click', (e) => {
+      e.stopPropagation(); // prevent card click from firing
+      const name = prompt("Enter your name:");
+      if(name) {
+        alert(`Hello, ${name}! Welcome to your first webpage demo!`);
+      } else {
+        alert("Hello! Please enter your name next time.");
+      }
+    });
+  </script>
+
+</body>
+</html>

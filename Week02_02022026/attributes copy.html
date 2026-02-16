@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HTML + CSS Styling Demo</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 30px;
+            background: linear-gradient(to right, #74ebd5, #ACB6E5);
+        }
+
+        header {
+            background-color: #222;
+            color: white;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        main {
+            background-color: white;
+            padding: 25px;
+            margin-top: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            color: #333;
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 10px;
+        }
+
+        .example {
+            margin: 20px 0;
+            padding: 15px;
+            background-color: #f9f9f9;
+            border-left: 6px solid #333;
+            border-radius: 8px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .example:hover {
+            transform: scale(1.02);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        /* Link Styling */
+        a {
+            color: #007BFF;
+            font-weight: bold;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        a:hover {
+            color: red;
+            text-decoration: underline;
+        }
+
+        /* Image Styling */
+        img {
+            margin-top: 10px;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+
+        img:hover {
+            transform: rotate(5deg) scale(1.1);
+        }
+
+        /* Input Styling */
+        input {
+            padding: 10px;
+            width: 250px;
+            border-radius: 5px;
+            border: 2px solid #ccc;
+            transition: border 0.3s, box-shadow 0.3s;
+        }
+
+        input:focus {
+            border-color: #007BFF;
+            box-shadow: 0 0 8px #007BFF;
+            outline: none;
+        }
+
+        /* Button Styling */
+        .action-button {
+            background-color: #333;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background 0.3s, transform 0.2s;
+        }
+
+        .action-button:hover {
+            background-color: #ff4b2b;
+            transform: translateY(-3px);
+        }
+
+        .action-button:active {
+            transform: scale(0.95);
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>HTML Attributes + CSS Effects Demo</h1>
+    </header>
+
+    <main>
+        <h2>Common HTML Attributes with CSS Effects</h2>
+
+        <div class="example">
+            <h3>Link with href and title</h3>
+            <a href="https://www.example.com" title="Visit Example">Click here</a>
+        </div>
+
+        <div class="example">
+            <h3>Image with src and alt</h3>
+            <img src="https://via.placeholder.com/150" alt="Placeholder image">
+        </div>
+
+        <div class="example">
+            <h3>Input with type and placeholder</h3>
+            <input type="text" placeholder="Enter your name">
+        </div>
+
+        <div class="example">
+            <h3>Button with id and class</h3>
+            <button id="submitBtn" class="action-button">Submit</button>
+        </div>
+
+    </main>
+
+</body>
+</html>
