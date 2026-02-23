@@ -1,23 +1,38 @@
-const args = process.argv.slice(2);
+const readline = require("readline");
 
-try {
-  if (args.length < 2) {
-    throw new Error("Please provide two numbers.");
+const rl = readline.createInterface({
+  input: process.stdin,
+  output: process.stdout
+});
+
+// Ask the first number
+rl.question("Enter the first number: ", (input1) => {
+  const num1 = Number(input1);
+
+  if (isNaN(num1)) {
+    console.log("Error: First input must be a valid number.");
+    rl.close();
+    return;
   }
 
-  const num1 = Number(args[0]);
-  const num2 = Number(args[1]);
+  // Ask the second number
+  rl.question("Enter the second number: ", (input2) => {
+    const num2 = Number(input2);
 
-  if (isNaN(num1) || isNaN(num2)) {
-    throw new Error("Both inputs must be valid numbers.");
-  }
+    if (isNaN(num2)) {
+      console.log("Error: Second input must be a valid number.");
+      rl.close();
+      return;
+    }
 
-  if (num2 === 0) {
-    throw new Error("Cannot divide by zero.");
-  }
+    if (num2 === 0) {
+      console.log("Error: Cannot divide by zero.");
+      rl.close();
+      return;
+    }
 
-  console.log("Result:", num1 / num2);
-
-} catch (error) {
-  console.error("Error:", error.message);
-}
+    // Valid division
+    console.log(`${num1} ÷ ${num2} = ${num1 / num2}`);
+    rl.close();
+  });
+});
